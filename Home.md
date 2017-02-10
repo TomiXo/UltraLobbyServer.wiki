@@ -1,1 +1,1 @@
-* * * * * * * * * * * Welcome to the UltraLobbyServer Wiki
+Welcome to UltraLobbyServer Wiki. To start, you have a sidebar, with this, you can navigate between all pages and get all help. 
